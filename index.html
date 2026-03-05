@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Real Estate</title>
+    <link rel="stylesheet" href="syle.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">RealEstate Co.</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#search">Search</a></li>
+                <li><a href="#listings">Listings</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Find Your Dream Home</h1>
+        <p>Discover the best properties in your area with modern design and all features.</p>
+        <a href="#search" class="btn">Start Searching</a>
+    </section>
+
+    <section id="search" class="search-section">
+        <h2>Search Properties</h2>
+        <div class="search-form">
+            <input type="text" id="location" placeholder="Location">
+            <select id="type">
+                <option value="">Property Type</option>
+                <option value="house">House</option>
+                <option value="apartment">Apartment</option>
+                <option value="condo">Condo</option>
+            </select>
+            <input type="number" id="min-price" placeholder="Min Price">
+            <input type="number" id="max-price" placeholder="Max Price">
+            <button id="search-btn">Search</button>
+        </div>
+    </section>
+
+    <section id="listings" class="listings">
+        <h2>Featured Listings</h2>
+        <div class="property-grid" id="property-grid">
+            <div class="property" data-location="New York" data-type="house" data-price="500000">
+                <div class="property-image">Image Placeholder</div>
+                <h3>Modern House in NYC</h3>
+                <p>Location: New York</p>
+                <p>Type: House</p>
+                <p>Price: $500,000</p>
+                <button class="details-btn">View Details</button>
+            </div>
+            <div class="property" data-location="Los Angeles" data-type="apartment" data-price="300000">
+                <div class="property-image">Image Placeholder</div>
+                <h3>Luxury Apartment in LA</h3>
+                <p>Location: Los Angeles</p>
+                <p>Type: Apartment</p>
+                <p>Price: $300,000</p>
+                <button class="details-btn">View Details</button>
+            </div>
+            <div class="property" data-location="Chicago" data-type="condo" data-price="250000">
+                <div class="property-image">Image Placeholder</div>
+                <h3>Cozy Condo in Chicago</h3>
+                <p>Location: Chicago</p>
+                <p>Type: Condo</p>
+                <p>Price: $250,000</p>
+                <button class="details-btn">View Details</button>
+            </div>
+            <div class="property" data-location="Miami" data-type="house" data-price="600000">
+                <div class="property-image">Image Placeholder</div>
+                <h3>Beach House in Miami</h3>
+                <p>Location: Miami</p>
+                <p>Type: House</p>
+                <p>Price: $600,000</p>
+                <button class="details-btn">View Details</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>We are a leading real estate company providing modern solutions for buying and selling properties.</p>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <form id="contact-form">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 RealEstate Co. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
